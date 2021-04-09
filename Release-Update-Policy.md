@@ -15,10 +15,12 @@
 If the current release is `v2.1.1` and you are releasing `v2.1.2`:
 1. Tag `v2.1.2`
 2. Update the `v2.1` minor tag to point to the same commit as `v2.1.2`
+    - `git tag -d v2.1 && git tag v2.1`
     - This is rolling forward the minor release
 3. Update the `v2` major tag to point to the same commit.
+    - `git tag -d v2 && git tag v2`
     - This is rolling forward the major release
-4. Push to upstream, deleting the tags you are overwriting.
+4. Delete the tags you are overwriting from the remote.
     - `git push upstream --delete v2.1 --delete v2`
 4. Push all 3 tags
 
