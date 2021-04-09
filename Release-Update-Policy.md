@@ -5,7 +5,8 @@
 
 ## Releasing
 1. Tag the new version with the new tag, depending on the release type (major, minor or patch).
-2. Roll forward any existing tags that should "include" this version.
+2. Update the CHANGELOG.md in respective repositories, for all release types.
+3. Roll forward any existing tags that should "include" this version.
 
 - If the release is a patch release, roll forward the major and minor tags.
 - Else if the release is a minor release, roll forward the major tag.
