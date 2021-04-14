@@ -43,5 +43,5 @@ So, the process is:
 
 This way, the major release will be newer than the minor one since it was edited "more recently".
 
-## Updating Release notes of major version
+## Updating Release notes of the major version
 If you release any minor version, update the release notes with all the feature that are included in the minor released version.
