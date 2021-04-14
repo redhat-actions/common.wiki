@@ -42,3 +42,6 @@ So, the process is:
 4. Edit the major rolling release (if it is a patch-level or minor-level change) so that it picks up the new tag, and save it.
 
 This way, the major release will be newer than the minor one since it was edited "more recently".
+
+## Updating Release notes of major version
+If you release any minor version, update the release notes with all the feature that are included in the minor released version.
