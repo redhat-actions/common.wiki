@@ -5,7 +5,7 @@ Below are the names of the secrets that we currently use in our workflows:
 
 - **REGISTRY_USER**: Username for the image registry.
 - **REGISTRY_PASSWORD**: Password or token for the image registry.
-- **OPENSHIFT_URL**: Openshift API Server URL.
+- **OPENSHIFT_SERVER**: Openshift API Server URL.
 - **OPENSHIFT_TOKEN**: Openshift Bearer Token.
 - **OPENSHIFT_USER**: Openshift username.
 - **OPENSHIFT_PASSWORD**: Openshift Password.
