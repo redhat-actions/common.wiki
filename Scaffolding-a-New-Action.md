@@ -7,9 +7,10 @@ All action repositories should have a `CI Checks` workflow that runs on **Push**
 1. Run any linters (minimally, ESLint)
 2. Use **bundle-verifier** to test that the committed bundle is up-to-date
 3. Use **action-io-generator** to test that the `action.yml` is in sync with the Inputs and Outputs enum
+4. Run a Link Checker on all `.md` files. 
 
 
-See the action repositories such as [buildah-build](https://github.com/redhat-actions/buildah-build/blob/main/.github/workflows/ci.yml) for practical examples of the CI checks. 
+See the action repositories such as [buildah-build](https://github.com/redhat-actions/buildah-build/blob/main/.github/workflows/ci.yml) for practical examples of the CI checks, and the [Link Checker](https://github.com/redhat-actions/buildah-build/blob/main/.github/workflows/link_check.yml).
 Write scripts that wrap these commands in the [package.json](https://github.com/redhat-actions/buildah-build/blob/main/package.json) for reusability, locally and in other scripts (like the pre-commit hook below).
 
 ## Pre Commit Hook
