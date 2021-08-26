@@ -5,7 +5,9 @@ All JavaScript/TypeScript actions should use the `action-io-generator` and `bund
 
 See the action repositories (such as [buildah-build](https://github.com/redhat-actions/buildah-build/blob/main/.github/workflows/ci.yml)) for practical examples of the CI checks.
 
-Add a pre-commit hook which runs the `action-io-generator` and the bundle script, so that these checks will pass when code is committed and pushed. When cloning, copy the script out into `.git/hooks/` and accept overwrites. Again, see an example in [buildah-build](https://github.com/redhat-actions/buildah-build/blob/main/git-hooks/pre-commit).
+Add a pre-commit hook which runs the `action-io-generator` and the bundle script, so that these checks will pass when code is committed and pushed. When cloning, copy the script out into `.git/hooks/` and accept overwrites. 
+
+Again, see an example in [buildah-build](https://github.com/redhat-actions/buildah-build/blob/main/git-hooks/pre-commit).
 
 ## Configuration Files
 
