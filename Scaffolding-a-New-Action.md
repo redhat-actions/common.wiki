@@ -22,4 +22,5 @@ It is recommended to also use the TSConfig and ESLint config from the common rep
 
 ## Other Notes
 
-Please also make sure to read the brief page on [Naming Guidelines](https://github.com/redhat-actions/common/wiki/Naming-Guidelines) in this wiki.
+- The Red Hat Actions are MIT Licensed.
+- Please read the brief page on [Naming Guidelines](https://github.com/redhat-actions/common/wiki/Naming-Guidelines) in this wiki.
