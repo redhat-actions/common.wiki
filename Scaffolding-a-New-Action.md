@@ -24,6 +24,6 @@ It is recommended to also use the TSConfig and ESLint config from the common rep
 
 ## Other Notes
 
-- You can use NPM or Yarn, it doesn't matter. The existing actions mostly use NPM though I prefer yarn now.
+- You can use NPM or yarn, it doesn't matter. The existing actions mostly use NPM though I prefer yarn now for its better performance.
 - The Red Hat Actions are MIT Licensed.
 - Please read the brief page on [Naming Guidelines](https://github.com/redhat-actions/common/wiki/Naming-Guidelines) in this wiki.
