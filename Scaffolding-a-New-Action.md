@@ -8,7 +8,9 @@ All action repositories should have a `CI Checks` workflow that runs on **Push**
 2. Use **bundle-verifier** to test that the committed bundle is up-to-date
 3. Use **action-io-generator** to test that the `action.yml` is in sync with the Inputs and Outputs enum
 
-See the action repositories such as [buildah-build](https://github.com/redhat-actions/buildah-build/blob/main/.github/workflows/ci.yml) for practical examples of the CI checks.
+
+See the action repositories such as [buildah-build](https://github.com/redhat-actions/buildah-build/blob/main/.github/workflows/ci.yml) for practical examples of the CI checks. 
+Write scripts that wrap these commands in the [package.json](https://github.com/redhat-actions/buildah-build/blob/main/package.json) for reusability, locally and in other scripts (like the pre-commit hook below).
 
 ## Pre Commit Hook
 
@@ -22,5 +24,6 @@ It is recommended to also use the TSConfig and ESLint config from the common rep
 
 ## Other Notes
 
+- You can use NPM or Yarn, it doesn't matter. The existing actions mostly use NPM though I prefer yarn now.
 - The Red Hat Actions are MIT Licensed.
 - Please read the brief page on [Naming Guidelines](https://github.com/redhat-actions/common/wiki/Naming-Guidelines) in this wiki.
