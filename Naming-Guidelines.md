@@ -14,4 +14,6 @@ Below are the names of the secrets that we currently use in our workflows:
 
 When naming Inputs and Outputs, use `snake_case`. 
 
+Some actions were written with `kebab-case`, so they remain that way. Actions must be internally consistent with their naming.
+
 Similarly, when writing workflows, try to use snake case for job and step IDs. 
