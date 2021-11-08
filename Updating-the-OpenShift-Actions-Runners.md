@@ -11,7 +11,8 @@ Image and chart versions do not have to be kept in lock-step, but their major ve
   - When a commit is pushed to any other branch, the updated image(s) are tagged with that branch name.
   - When a tag is pushed, the update image(s) are pushed with that tag.
 2. The runner chart is updated by [this workflow](https://github.com/redhat-actions/openshift-actions-runner-chart/blob/main/.github/workflows/publish_pages.yml) which packages the chart as a Helm repository and pushes it to GitHub pages.
-  - It is not always required to update the chart if the images are updated, or vice-versa - but it usually is. For example, if new configuration through the environment is added to the images, a new value should be added to the chart to easily pass-through that value to the runner container.
+  - It is not always required to update the chart if the images are updated, or vice-versa, but it usually is. 
+  - For example, if new configuration through the environment is added to the images, a new value should be added to the chart to easily pass-through that value to the runner container.
 
 By default, the chart and the [runner installer](https://github.com/redhat-actions/openshift-actions-runner-installer) both point to `quay.io/redhat-github-actions/runner:v1` as the default image/tag to use.
 
