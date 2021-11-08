@@ -1,4 +1,4 @@
-Updating [the runners](https://github.com/redhat-actions/openshift-actions-runners) and [the runner chart](https://github.com/redhat-actions/openshift-actions-runner-chart) is fully automated by a few Actions workflows.
+Updating [the runners](https://github.com/redhat-actions/openshift-actions-runners) and [the runner chart](https://github.com/redhat-actions/openshift-actions-runner-chart) is almost fully automated by a few Actions workflows.
 
 Both the chart and the runners should be semantically versioned, and follow the exact same [tagging rules as Actions](https://github.com/redhat-actions/common/wiki/Release-Update-Policy-for-Actions). This includes rolling forward tags that "include" the new tag release.
 
